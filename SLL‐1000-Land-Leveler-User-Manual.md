@@ -4,10 +4,10 @@
 
 **SYNEREX, Inc.**
 
-1.균평 작업 과정  
+# 1.균평 작업 과정  
 균평 작업은 프로젝트 생성, Survey 수행, 균평 수행 순으로 진행된다.
 
-1.1  프로젝트 생성 
+# 1.1  프로젝트 생성 
 
 1.1.1 좌측상단 탭 아이콘을 클릭한다.  
 ![프로젝트_생성_1](https://github.com/synrtk/LandLeveler/assets/149472847/ec4aff35-50f4-4678-bb2d-18348c9ba9c9)
@@ -18,7 +18,7 @@
 ![프로젝트_생성_2](https://github.com/synrtk/LandLeveler/assets/149472847/c6cfafa3-6471-418f-88f7-fb2da38a3920)
 
 
-1.2 Survey 수행  
+# 1.2 Survey 수행  
 
 1.2.1 COM 연결 및 지도 위치 / 방향 / 배율 조정한다.  
 ![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/65ee14a2-54b0-4fe6-b5f8-9788de9d422b)
@@ -45,7 +45,7 @@
 
 
 
-1.3 균평 수행 
+# 1.3 균평 수행 
 
 1.3.1 균평 모드로 전환
 
@@ -70,7 +70,7 @@
 1.3.5 균평 초기화  
 ![1 3 5](https://github.com/synrtk/LandLeveler/assets/149472847/1d365c7e-0154-4ee4-868f-bd358606940a)
 
-1.4 프로젝트 관리  
+# 1.4 프로젝트 관리  
 
 1.4.1 프로젝트 열기  
 ![1 4 1](https://github.com/synrtk/LandLeveler/assets/149472847/f12bfc47-3336-4df7-a41d-5c7048cdd40d)
