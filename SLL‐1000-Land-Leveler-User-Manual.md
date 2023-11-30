@@ -19,34 +19,35 @@
 
 
 # 1.2 Survey 수행  
-1.2.1 COM 연결 
+1.2.1 COM 연결  
+![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/218191a6-07e4-4696-aa05-f7992790a03d)
+ 
 
-1.2.2 지도 위치 / 회전 방향 / 크기 배율 조정
+1.2.2 지도 크기 배율 및 회전 각도 조정
       지도 위에 마우스 좌클릭 후 드래그하여 지도 위치를 조정하고,  
       +/- 버튼을 클릭하여 배율과 회전 각도를 조정한다.  
-![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/65ee14a2-54b0-4fe6-b5f8-9788de9d422b)
+![1 2 2](https://github.com/synrtk/LandLeveler/assets/149472847/33ef9ca5-77c5-4f6b-9b0f-018ff7ba6b9a)
+
 
 1.2.3 기준 높이 설정
 기준 높이로 설정할 지점으로 이동하여 기준 높이를 설정한다.
 
-![1 2 2](https://github.com/synrtk/LandLeveler/assets/149472847/6773189a-514f-4a31-b6ce-4b5b38bf2b4f)
+![1 2 3](https://github.com/synrtk/LandLeveler/assets/149472847/8fb12f84-dbd0-4e18-b164-00be64faa71d)
 
 
 1.2.4 Survey 시작
 
-![1 2 3](https://github.com/synrtk/LandLeveler/assets/149472847/211966b2-8ea3-4183-a92d-8893e160f513)
+![1 2 4](https://github.com/synrtk/LandLeveler/assets/149472847/5dce9608-16aa-464c-b72c-063a2d292685)
 
 
 1.2.5 Survey 정지
 
-![1 2 4](https://github.com/synrtk/LandLeveler/assets/149472847/e15c7a30-ec42-4bb6-9dfa-0cf89ddf4366)
-
+![1 2 5](https://github.com/synrtk/LandLeveler/assets/149472847/c3da486a-1e59-4025-a777-017a5c83680f)
 
 
 1.2.6 Survey 초기화
 
-![1 2 5](https://github.com/synrtk/LandLeveler/assets/149472847/26168171-b273-46c4-aa5b-442ebd82c8a9)
-
+![1 2 6](https://github.com/synrtk/LandLeveler/assets/149472847/e18c6165-2a4f-4d32-a971-18ab48ec4c1c)
 
 
 # 1.3 균평 수행 
@@ -60,19 +61,20 @@
   
 
 1.3.2 기준 고도 설정  
-![1 3 2](https://github.com/synrtk/LandLeveler/assets/149472847/cefb978a-4320-48d8-8311-c7108ab4efc2)
 
-
+![1 3 2](https://github.com/synrtk/LandLeveler/assets/149472847/7d58ab9f-89e2-4139-900d-878ce82905e4)
 
 1.3.3 균평 시작  
-![1 3 3](https://github.com/synrtk/LandLeveler/assets/149472847/da30199c-7af8-4f5c-ba2f-54fb0c09e8d5)
 
+![1 3 3](https://github.com/synrtk/LandLeveler/assets/149472847/8a82dc5c-a01c-4892-9cc7-94dd9974b55e)
 
 1.3.4 균평 정지 균평 작업이 완료되면 "균평 정지"를 클릭한다.  
-![1 3 4](https://github.com/synrtk/LandLeveler/assets/149472847/ab480172-08c5-4335-a219-e533f909b783)
+
+![1 3 4](https://github.com/synrtk/LandLeveler/assets/149472847/9a181313-af44-4fd2-b78f-a0be282892c3)
 
 1.3.5 균평 초기화  
-![1 3 5](https://github.com/synrtk/LandLeveler/assets/149472847/1d365c7e-0154-4ee4-868f-bd358606940a)
+
+![1 3 5](https://github.com/synrtk/LandLeveler/assets/149472847/cbfcad33-61ee-4318-996b-37aa2e3b86de)
 
 # 2 프로젝트 관리  
 
