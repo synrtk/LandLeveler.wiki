@@ -70,18 +70,18 @@
 1.3.5 균평 초기화  
 ![1 3 5](https://github.com/synrtk/LandLeveler/assets/149472847/1d365c7e-0154-4ee4-868f-bd358606940a)
 
-# 1.4 프로젝트 관리  
+# 2 프로젝트 관리  
 
-1.4.1 프로젝트 열기  
+# 2.1 프로젝트 열기  
 ![1 4 1](https://github.com/synrtk/LandLeveler/assets/149472847/f12bfc47-3336-4df7-a41d-5c7048cdd40d)
 
-1.4.2 최근 프로젝트 목록  
+# 2.2 최근 프로젝트 목록  
 ![1 4 2](https://github.com/synrtk/LandLeveler/assets/149472847/7f8cfe5b-fee8-4ea7-a9f7-d73e66d95bf5)
 
-[1.4.3 목록의 프로젝트 열기  
+# 2.3 목록의 프로젝트 열기  
 ![1 4 3](https://github.com/synrtk/LandLeveler/assets/149472847/0733014a-1f90-4c73-bf28-bb1be1d24a94)
 
-1.4.4 목록에서 프로젝트 삭제  
+# 2.4 목록에서 프로젝트 삭제  
 실제 프로젝트 파일은 삭제되지 않고 목록에서만 삭제된다.  
 ![1 4 4](https://github.com/synrtk/LandLeveler/assets/149472847/81954a92-ee2b-4f7f-995b-88dda0f48849)
 
