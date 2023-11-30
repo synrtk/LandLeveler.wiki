@@ -19,29 +19,31 @@
 
 
 # 1.2 Survey 수행  
+1.2.1 COM 연결 
 
-1.2.1 COM 연결 및 지도 위치 / 방향 / 배율 조정법.   
+1.2.2 지도 위치 / 회전 방향 / 크기 배율 조정
       지도 위에 마우스 좌클릭 후 드래그하여 지도 위치를 조정하고,  
       +/- 버튼을 클릭하여 배율과 회전 각도를 조정한다.  
 ![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/65ee14a2-54b0-4fe6-b5f8-9788de9d422b)
 
+1.2.3 기준 높이 설정
+기준 높이로 설정할 지점으로 이동하여 기준 높이를 설정한다.
 
-1.2.2 기준 높이 설정 기준 높이로 설정할 지점으로 이동하여 기준 높이를 설정한다.
 ![1 2 2](https://github.com/synrtk/LandLeveler/assets/149472847/6773189a-514f-4a31-b6ce-4b5b38bf2b4f)
 
 
-1.2.3 Survey 시작
+1.2.4 Survey 시작
 
 ![1 2 3](https://github.com/synrtk/LandLeveler/assets/149472847/211966b2-8ea3-4183-a92d-8893e160f513)
 
 
-1.2.4 Survey 정지
+1.2.5 Survey 정지
 
 ![1 2 4](https://github.com/synrtk/LandLeveler/assets/149472847/e15c7a30-ec42-4bb6-9dfa-0cf89ddf4366)
 
 
 
-1.2.5 Survey 초기화
+1.2.6 Survey 초기화
 
 ![1 2 5](https://github.com/synrtk/LandLeveler/assets/149472847/26168171-b273-46c4-aa5b-442ebd82c8a9)
 
