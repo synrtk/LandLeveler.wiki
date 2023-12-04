@@ -10,17 +10,19 @@
 # 1.1  프로젝트 생성 
 
 1.1.1 좌측상단 탭 아이콘을 클릭한다.  
-![1 1 1](https://github.com/synrtk/LandLeveler/assets/149472847/b6e06cec-602f-40b6-8689-3a92cfac9a01)  
+![1 1 1](https://github.com/synrtk/LandLeveler/assets/149472847/46b10dcf-e370-437b-b838-b3e91ece675e)  
 
 
   1.1.2 '새 프로젝트' 를 클릭하여 프로젝트명을 입력하시고 '새 프로젝트
-만들기' 를 클릭하여 프로젝트를 생성한다.  
-![1 1 2](https://github.com/synrtk/LandLeveler/assets/149472847/20d6f67b-03db-4eff-bb1e-40560675d4b4)  
+만들기' 를 클릭하여 프로젝트를 생성한다.    
+![1 1 2](https://github.com/synrtk/LandLeveler/assets/149472847/76e9a084-f290-434a-ad2c-27df27c9e431)  
+
 
 
 # 1.2 Survey 수행  
 1.2.1 COM 연결  
-![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/8ea63f07-270a-4bb2-abd3-42a4df062276)  
+![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/4d9fffba-aee5-4b19-8008-a757a472b46e)  
+
 
 
 1.2.2 지도 크기 배율 및 회전 각도 조정
