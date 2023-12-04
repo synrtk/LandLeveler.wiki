@@ -21,8 +21,7 @@
 
 # 1.2 Survey 수행  
 1.2.1 COM 연결  
-![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/4d9fffba-aee5-4b19-8008-a757a472b46e)  
-
+![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/fabbd675-2d55-4800-9f75-cf5131f1e3c3)  
 
 
 1.2.2 지도 크기 배율 및 회전 각도 조정
