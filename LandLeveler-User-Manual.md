@@ -10,84 +10,84 @@
 # 1.1  프로젝트 생성 
 
 1.1.1 좌측상단 탭 아이콘을 클릭한다.  
-![프로젝트_생성_1](https://github.com/synrtk/LandLeveler/assets/149472847/ec4aff35-50f4-4678-bb2d-18348c9ba9c9)
+![1 1 1](https://github.com/synrtk/LandLeveler/assets/149472847/b6e06cec-602f-40b6-8689-3a92cfac9a01)  
 
 
   1.1.2 '새 프로젝트' 를 클릭하여 프로젝트명을 입력하시고 '새 프로젝트
 만들기' 를 클릭하여 프로젝트를 생성한다.  
-![프로젝트_생성_2](https://github.com/synrtk/LandLeveler/assets/149472847/c6cfafa3-6471-418f-88f7-fb2da38a3920)
+![1 1 2](https://github.com/synrtk/LandLeveler/assets/149472847/20d6f67b-03db-4eff-bb1e-40560675d4b4)  
 
 
 # 1.2 Survey 수행  
 1.2.1 COM 연결  
-![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/218191a6-07e4-4696-aa05-f7992790a03d)
- 
+![1 2 1](https://github.com/synrtk/LandLeveler/assets/149472847/8ea63f07-270a-4bb2-abd3-42a4df062276)  
+
 
 1.2.2 지도 크기 배율 및 회전 각도 조정
       지도 위에 마우스 좌클릭 후 드래그하여 지도 위치를 조정하고,  
       +/- 버튼을 클릭하여 배율과 회전 각도를 조정한다.  
-![1 2 2](https://github.com/synrtk/LandLeveler/assets/149472847/33ef9ca5-77c5-4f6b-9b0f-018ff7ba6b9a)
+![1 2 2](https://github.com/synrtk/LandLeveler/assets/149472847/97417521-7e70-4929-9bf5-26d20372a31c)  
 
 
 1.2.3 기준 높이 설정
-기준 높이로 설정할 지점으로 이동하여 기준 높이를 설정한다.
+기준 높이로 설정할 지점으로 이동하여 기준 높이를 설정한다.  
+![1 2 3](https://github.com/synrtk/LandLeveler/assets/149472847/d0cfe767-a062-44a0-808e-53d567ddc5bf)  
 
-![1 2 3](https://github.com/synrtk/LandLeveler/assets/149472847/8fb12f84-dbd0-4e18-b164-00be64faa71d)
 
 
 1.2.4 Survey 시작
 
-![1 2 4](https://github.com/synrtk/LandLeveler/assets/149472847/5dce9608-16aa-464c-b72c-063a2d292685)
+![1 2 4](https://github.com/synrtk/LandLeveler/assets/149472847/ee580603-7fe5-41fb-bf37-d1ed55b229da)  
 
 
 1.2.5 Survey 정지
 
-![1 2 5](https://github.com/synrtk/LandLeveler/assets/149472847/c3da486a-1e59-4025-a777-017a5c83680f)
+![1 2 5](https://github.com/synrtk/LandLeveler/assets/149472847/c7542dd5-46b4-46cf-a089-e0011051c89f)  
 
 
-1.2.6 Survey 초기화
+1.2.6 Survey 초기화  
 
-![1 2 6](https://github.com/synrtk/LandLeveler/assets/149472847/e18c6165-2a4f-4d32-a971-18ab48ec4c1c)
+![1 2 6](https://github.com/synrtk/LandLeveler/assets/149472847/3aca08e0-6490-4b01-ac80-e7f69c20db8c)  
+
 
 
 # 1.3 균평 수행 
 
 1.3.1 균평 모드로 전환
 
-![1 3 1](https://github.com/synrtk/LandLeveler/assets/149472847/60948281-3744-4479-bf5d-da87410df2bc)
-
-![1 3 1 1](https://github.com/synrtk/LandLeveler/assets/149472847/cb894cd7-00fd-453f-9fb9-a69780c4d608)  
-
+![1 3 1](https://github.com/synrtk/LandLeveler/assets/149472847/ca4288fc-c2ff-43b3-96ad-49ad7757ab80)  
+![1 3 1#](https://github.com/synrtk/LandLeveler/assets/149472847/56926ed7-d3ee-4b93-81f4-3e65056fb577)  
   
 
 1.3.2 기준 고도 설정  
 
-![1 3 2](https://github.com/synrtk/LandLeveler/assets/149472847/7d58ab9f-89e2-4139-900d-878ce82905e4)
+![1 3 2](https://github.com/synrtk/LandLeveler/assets/149472847/d802f615-5a34-4874-bbcf-d952cbc26dd2)  
 
 1.3.3 균평 시작  
 
-![1 3 3](https://github.com/synrtk/LandLeveler/assets/149472847/8a82dc5c-a01c-4892-9cc7-94dd9974b55e)
+![1 3 3](https://github.com/synrtk/LandLeveler/assets/149472847/1d307af0-f6e7-4a01-ad7e-2858eaf4d920)  
 
 1.3.4 균평 정지 균평 작업이 완료되면 "균평 정지"를 클릭한다.  
 
-![1 3 4](https://github.com/synrtk/LandLeveler/assets/149472847/9a181313-af44-4fd2-b78f-a0be282892c3)
+![1 3 4](https://github.com/synrtk/LandLeveler/assets/149472847/561fcc35-effc-4a4c-b44e-487b1c791440)  
 
 1.3.5 균평 초기화  
 
-![1 3 5](https://github.com/synrtk/LandLeveler/assets/149472847/cbfcad33-61ee-4318-996b-37aa2e3b86de)
+![1 3 5](https://github.com/synrtk/LandLeveler/assets/149472847/7e46d9b9-9945-463b-b53b-b231d76ea3d6)  
 
 # 2 프로젝트 관리  
 
 # 2.1 프로젝트 열기  
-![1 4 1](https://github.com/synrtk/LandLeveler/assets/149472847/f12bfc47-3336-4df7-a41d-5c7048cdd40d)
+![2 1](https://github.com/synrtk/LandLeveler/assets/149472847/c988f64e-ab85-4cbe-b9a2-8ebe575a4430)  
 
 # 2.2 최근 프로젝트 목록  
-![1 4 2](https://github.com/synrtk/LandLeveler/assets/149472847/7f8cfe5b-fee8-4ea7-a9f7-d73e66d95bf5)
+![2 2](https://github.com/synrtk/LandLeveler/assets/149472847/32005bf7-19e8-4399-b0c6-b8f8be183256)  
 
 # 2.3 목록의 프로젝트 열기  
-![1 4 3](https://github.com/synrtk/LandLeveler/assets/149472847/0733014a-1f90-4c73-bf28-bb1be1d24a94)
+![2 3](https://github.com/synrtk/LandLeveler/assets/149472847/335a43d3-a2cf-414c-9585-c4ce0b5eb47a)  
 
 # 2.4 목록에서 프로젝트 삭제  
 실제 프로젝트 파일은 삭제되지 않고 목록에서만 삭제된다.  
-![1 4 4](https://github.com/synrtk/LandLeveler/assets/149472847/81954a92-ee2b-4f7f-995b-88dda0f48849)
+![2 4](https://github.com/synrtk/LandLeveler/assets/149472847/b3d3d87c-f682-4e14-9bed-39057c71179e)  
+
 
