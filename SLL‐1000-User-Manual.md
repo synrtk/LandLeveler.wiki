@@ -1,9 +1,4 @@
-**SLL-1000 Synerex Land Leveler**
-
-**USER MANUAL 사용자 설명서**
-
-**SYNEREX, Inc.**
-
+SLL-1000 (Synerex Land Leveler)
 # 1.균평 작업 과정  
 균평 작업은 프로젝트 생성, Survey 수행, 균평 수행 순으로 진행된다.
 
